@@ -20,10 +20,10 @@ export function NoteCard({ note, onPress, onDelete, onTogglePin }: NoteCardProps
     >
       <View style={styles.header}>
         <TouchableOpacity onPress={() => onTogglePin(note.id)} style={styles.iconButton}>
-          <Pin size={18} color="#ffffff" fill={note.isPinned ? '#ffffff' : 'transparent'} />
+          <Pin size={18} stroke="#ffffff" fill={note.isPinned ? '#ffffff' : 'transparent'} />
         </TouchableOpacity>
         <TouchableOpacity onPress={() => onDelete(note.id)} style={styles.iconButton}>
-          <Trash2 size={18} color="#ffffff" />
+          <Trash2 size={18} stroke="#ffffff" />
         </TouchableOpacity>
       </View>
       

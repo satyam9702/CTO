@@ -36,13 +36,13 @@ export function MonthlyCalendar({
     <View style={styles.container}>
       <View style={styles.header}>
         <TouchableOpacity onPress={() => onMonthChange('prev')} style={styles.navButton}>
-          <ChevronLeft size={24} color="#6366f1" />
+          <ChevronLeft size={24} stroke="#6366f1" />
         </TouchableOpacity>
         <Text style={styles.monthTitle}>
           {getMonthName(month)} {year}
         </Text>
         <TouchableOpacity onPress={() => onMonthChange('next')} style={styles.navButton}>
-          <ChevronRight size={24} color="#6366f1" />
+          <ChevronRight size={24} stroke="#6366f1" />
         </TouchableOpacity>
       </View>
 

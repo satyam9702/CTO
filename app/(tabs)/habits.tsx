@@ -164,7 +164,7 @@ export default function HabitsScreen() {
       <View style={styles.header}>
         <Text style={styles.headerTitle}>My Habits</Text>
         <TouchableOpacity style={styles.addButton} onPress={handleAddHabit}>
-          <Plus size={24} color="#ffffff" />
+          <Plus size={24} stroke="#ffffff" />
         </TouchableOpacity>
       </View>
 
@@ -207,7 +207,7 @@ export default function HabitsScreen() {
           <View style={styles.modalHeader}>
             <Text style={styles.modalTitle}>{selectedHabit?.name}</Text>
             <TouchableOpacity onPress={() => setShowCalendar(false)}>
-              <X size={24} color="#64748b" />
+              <X size={24} stroke="#64748b" />
             </TouchableOpacity>
           </View>
           <MonthlyCalendar

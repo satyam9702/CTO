@@ -113,7 +113,7 @@ export default function NotesScreen() {
     <SafeAreaView style={styles.container} edges={['bottom']}>
       <View style={styles.searchBar}>
         <View style={styles.searchContainer}>
-          <Search size={20} color="#94a3b8" />
+          <Search size={20} stroke="#94a3b8" />
           <TextInput
             style={styles.searchInput}
             placeholder="Search notes..."
@@ -122,7 +122,7 @@ export default function NotesScreen() {
           />
         </View>
         <TouchableOpacity style={styles.addButton} onPress={handleAddNote}>
-          <Plus size={24} color="#ffffff" />
+          <Plus size={24} stroke="#ffffff" />
         </TouchableOpacity>
       </View>
 

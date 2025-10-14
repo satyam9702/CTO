@@ -26,7 +26,7 @@ export function WorkoutCard({ workout, onPress, variant = 'list' }: WorkoutCardP
       activeOpacity={0.85}
     >
       <View style={styles.iconContainer}>
-        <Dumbbell size={28} color="#6366f1" />
+        <Dumbbell size={28} stroke="#6366f1" />
       </View>
 
       <View style={styles.content}>
@@ -46,21 +46,21 @@ export function WorkoutCard({ workout, onPress, variant = 'list' }: WorkoutCardP
 
           {workout.estimatedDuration && (
             <View style={styles.metric}>
-              <Clock size={14} color="#64748b" />
+              <Clock size={14} stroke="#64748b" />
               <Text style={styles.metricText}>{workout.estimatedDuration} min</Text>
             </View>
           )}
 
           {workout.estimatedCalories && (
             <View style={styles.metric}>
-              <Flame size={14} color="#f97316" />
+              <Flame size={14} stroke="#f97316" />
               <Text style={styles.metricText}>{workout.estimatedCalories} cal</Text>
             </View>
           )}
         </View>
       </View>
 
-      <ChevronRight size={24} color="#94a3b8" />
+      <ChevronRight size={24} stroke="#94a3b8" />
     </TouchableOpacity>
   );
 }

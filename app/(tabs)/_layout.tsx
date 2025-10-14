@@ -3,7 +3,7 @@ import { useColorScheme } from 'react-native';
 import { CheckCircle, NotebookPen, BarChart3, CalendarCheck, Dumbbell } from 'lucide-react-native';
 
 function TabBarIcon({ color, Icon }: { color: string; Icon: typeof CheckCircle }) {
-  return <Icon size={22} color={color} />;
+  return <Icon size={22} stroke={color} />;
 }
 
 export default function TabLayout() {

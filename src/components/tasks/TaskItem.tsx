@@ -27,16 +27,16 @@ export function TaskItem({ task, onToggle, onDelete }: TaskItemProps) {
         <View style={styles.header}>
           <View style={styles.iconAndTitle}>
             {isCompleted ? (
-              <CheckCircle size={20} color="#22c55e" fill="#22c55e" />
+              <CheckCircle size={20} stroke="#22c55e" fill="#22c55e" />
             ) : (
-              <Circle size={20} color="#94a3b8" />
+              <Circle size={20} stroke="#94a3b8" />
             )}
             <Text style={[styles.title, isCompleted && styles.completedText]}>
               {task.title}
             </Text>
           </View>
           <TouchableOpacity onPress={() => onDelete(task.id)} style={styles.deleteButton}>
-            <Trash2 size={18} color="#ef4444" />
+            <Trash2 size={18} stroke="#ef4444" />
           </TouchableOpacity>
         </View>
 
@@ -49,14 +49,14 @@ export function TaskItem({ task, onToggle, onDelete }: TaskItemProps) {
         <View style={styles.footer}>
           {task.category && (
             <View style={styles.tag}>
-              <Tag size={12} color="#6366f1" />
+              <Tag size={12} stroke="#6366f1" />
               <Text style={styles.tagText}>{task.category}</Text>
             </View>
           )}
           
           {task.dueDate && (
             <View style={styles.tag}>
-              <Clock size={12} color="#f59e0b" />
+              <Clock size={12} stroke="#f59e0b" />
               <Text style={styles.tagText}>{formatDate(task.dueDate)}</Text>
             </View>
           )}

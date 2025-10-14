@@ -112,13 +112,13 @@ export default function WorkoutsScreen() {
             onPress={() => setViewMode(prev => (prev === 'list' ? 'grid' : 'list'))}
           >
             {viewMode === 'list' ? (
-              <LayoutGrid size={20} color="#6366f1" />
+              <LayoutGrid size={20} stroke="#6366f1" />
             ) : (
-              <List size={20} color="#6366f1" />
+              <List size={20} stroke="#6366f1" />
             )}
           </TouchableOpacity>
           <TouchableOpacity style={styles.addButton} onPress={handleAddWorkout}>
-            <Plus size={24} color="#ffffff" />
+            <Plus size={24} stroke="#ffffff" />
           </TouchableOpacity>
         </View>
       </View>
