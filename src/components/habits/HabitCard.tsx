@@ -19,7 +19,7 @@ export function HabitCard({ habit, streak, completionRate, onPress, onEdit, onDe
       <View style={styles.header}>
         <View style={styles.titleContainer}>
           <View style={[styles.icon, { backgroundColor: `${habit.color}20` }] }>
-            <Flame size={20} color={habit.color} />
+            <Flame size={20} stroke={habit.color} />
           </View>
           <View>
             <Text style={styles.title}>{habit.name}</Text>
@@ -28,10 +28,10 @@ export function HabitCard({ habit, streak, completionRate, onPress, onEdit, onDe
         </View>
         <View style={styles.actions}>
           <TouchableOpacity onPress={onEdit} style={styles.actionButton}>
-            <Pencil size={18} color="#6366f1" />
+            <Pencil size={18} stroke="#6366f1" />
           </TouchableOpacity>
           <TouchableOpacity onPress={onDelete} style={styles.actionButton}>
-            <Trash2 size={18} color="#ef4444" />
+            <Trash2 size={18} stroke="#ef4444" />
           </TouchableOpacity>
         </View>
       </View>

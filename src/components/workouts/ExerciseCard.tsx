@@ -15,7 +15,7 @@ export function ExerciseCard({ exercise, onDelete, variant = 'list' }: ExerciseC
       <View style={styles.header}>
         <Text style={styles.title}>{exercise.name}</Text>
         <TouchableOpacity onPress={() => onDelete(exercise.id)}>
-          <Trash2 size={18} color="#ef4444" />
+          <Trash2 size={18} stroke="#ef4444" />
         </TouchableOpacity>
       </View>
       <View style={styles.metricsRow}>

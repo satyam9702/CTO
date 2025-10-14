@@ -171,7 +171,7 @@ export default function TasksScreen() {
             <View style={styles.modalHeader}>
               <Text style={styles.modalTitle}>Add New Task</Text>
               <TouchableOpacity onPress={() => setModalVisible(false)}>
-                <X size={24} color="#64748b" />
+                <X size={24} stroke="#64748b" />
               </TouchableOpacity>
             </View>
 
@@ -203,7 +203,7 @@ export default function TasksScreen() {
                 style={[styles.input, styles.dateButton]}
                 onPress={showDatePicker}
               >
-                <CalendarClock size={20} color="#64748b" />
+                <CalendarClock size={20} stroke="#64748b" />
                 <Text style={[styles.dateButtonText, newTask.dueDate && styles.dateButtonTextActive]}>
                   {newTask.dueDate
                     ? `${formatDate(newTask.dueDate)} · ${formatTime(newTask.dueDate)}`

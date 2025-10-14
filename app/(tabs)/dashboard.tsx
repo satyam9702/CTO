@@ -87,7 +87,7 @@ export default function DashboardScreen() {
         </View>
 
         <View style={styles.highlightCard}>
-          <CalendarDays size={28} color="#6366f1" />
+          <CalendarDays size={28} stroke="#6366f1" />
           <View style={styles.highlightContent}>
             <Text style={styles.highlightTitle}>Stay Consistent</Text>
             <Text style={styles.highlightText}>

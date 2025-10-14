@@ -135,21 +135,21 @@ export default function WorkoutDetailScreen() {
 
           <View style={styles.metricsRow}>
             <View style={styles.metricCard}>
-              <Clock size={20} color="#6366f1" />
+              <Clock size={20} stroke="#6366f1" />
               <View>
                 <Text style={styles.metricLabel}>Total Duration</Text>
                 <Text style={styles.metricValue}>{totalDuration} min</Text>
               </View>
             </View>
             <View style={styles.metricCard}>
-              <Flame size={20} color="#f97316" />
+              <Flame size={20} stroke="#f97316" />
               <View>
                 <Text style={styles.metricLabel}>Calories Burned</Text>
                 <Text style={styles.metricValue}>{totalCalories} cal</Text>
               </View>
             </View>
             <View style={styles.metricCard}>
-              <Trophy size={20} color="#22c55e" />
+              <Trophy size={20} stroke="#22c55e" />
               <View>
                 <Text style={styles.metricLabel}>This Month</Text>
                 <Text style={styles.metricValue}>{completionsThisMonth} sessions</Text>
@@ -169,7 +169,7 @@ export default function WorkoutDetailScreen() {
               style={styles.iconButton}
               onPress={() => setViewMode(prev => (prev === 'list' ? 'grid' : 'list'))}
             >
-              {viewMode === 'list' ? <LayoutGrid size={20} color="#64748b" /> : <List size={20} color="#64748b" />}
+              {viewMode === 'list' ? <LayoutGrid size={20} stroke="#64748b" /> : <List size={20} stroke="#64748b" />}
             </TouchableOpacity>
             <TouchableOpacity style={styles.secondaryButton} onPress={() => setShowExerciseForm(true)}>
               <Text style={styles.secondaryButtonText}>Add Exercise</Text>
@@ -214,13 +214,13 @@ export default function WorkoutDetailScreen() {
                 <View style={styles.completionMetrics}>
                   {completion.duration && (
                     <View style={styles.completionMetric}>
-                      <Clock size={16} color="#6366f1" />
+                      <Clock size={16} stroke="#6366f1" />
                       <Text style={styles.completionMetricText}>{completion.duration} min</Text>
                     </View>
                   )}
                   {completion.caloriesBurned && (
                     <View style={styles.completionMetric}>
-                      <Flame size={16} color="#f97316" />
+                      <Flame size={16} stroke="#f97316" />
                       <Text style={styles.completionMetricText}>{completion.caloriesBurned} cal</Text>
                     </View>
                   )}

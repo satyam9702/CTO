@@ -14,7 +14,7 @@ export function StatCard({ title, value, icon: Icon, iconColor, subtitle }: Stat
   return (
     <View style={styles.container}>
       <View style={[styles.iconContainer, { backgroundColor: `${iconColor}20` }]}>
-        <Icon size={24} color={iconColor} />
+        <Icon size={24} stroke={iconColor} />
       </View>
       <View style={styles.content}>
         <Text style={styles.title}>{title}</Text>
